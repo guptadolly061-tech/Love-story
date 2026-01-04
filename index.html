@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Love Story ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffd1dc, #ff9eb5, #ffc1cc);
+      color: #5a0f2e;
+    }
+    header {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.2rem;
+      color: #a1004f;
+    }
+    header p {
+      font-size: 1.25rem;
+      max-width: 700px;
+      margin: 25px auto 0;
+      background: rgba(255,255,255,0.6);
+      padding: 25px;
+      border-radius: 20px;
+    }
+    section {
+      padding: 70px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .section-title {
+      text-align: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4rem;
+      margin-bottom: 40px;
+      color: #8a003a;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 22px;
+    }
+    .gallery img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      border-radius: 22px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.18);
+      transition: transform 0.4s ease;
+      cursor: pointer;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      text-align: center;
+      padding: 45px 20px;
+      background: rgba(255,255,255,0.5);
+      font-size: 0.95rem;
+    }
+    footer span { color: #a1004f; }
+  </style>
+</head>
+<body>
+
+<!-- PASSWORD SCREEN -->
+<div id="lockScreen" style="position:fixed;top:0;left:0;width:100%;height:100%;background:linear-gradient(135deg,#ffd1dc,#ff9eb5);display:flex;align-items:center;justify-content:center;z-index:9999;">
+  <div style="background:white;padding:30px;border-radius:20px;text-align:center;max-width:300px;box-shadow:0 10px 30px rgba(0,0,0,0.2);">
+    <h2 style="color:#a1004f;font-family:'Playfair Display',serif;">💖 Private Love Space 💖</h2>
+    <p>Only for Hussain</p>
+    <input type="password" id="password" placeholder="Enter secret" style="padding:10px;width:100%;border-radius:10px;border:1px solid #ccc;">
+    <br><br>
+    <button onclick="unlock()" style="padding:10px 20px;border:none;border-radius:20px;background:#ff5c8a;color:white;">Enter 💗</button>
+  </div>
+</div>
+
+<!-- MUSIC BUTTON -->
+<button id="musicBtn" onclick="playMusic()" style="position:fixed;bottom:20px;right:20px;padding:15px;border-radius:50%;border:none;background:#ff5c8a;color:white;font-size:18px;z-index:1000;">🎵</button>
+
+<audio id="bgMusic" loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+
+  <!-- HERO SECTION -->
+  <header>
+    <div>
+      <h1>Our Little Forever 💗</h1>
+      <p>
+        In this soft little corner of the internet lives our tiny universe — just us, our love, and all the moments that make my heart smile. 
+        <br><br>
+        Hussain, you are my calm in chaos, my safe place, and my most beautiful adventure. Every day with you feels warmer, sweeter, and more magical than the last.
+        <br><br>
+        I love you in ways words will never fully hold, and I promise to always be your Doll — choosing you, loving you, and growing with you, forever 💞
+      </p>
+    </div>
+  </header>
+
+  <!-- BACKGROUND MUSIC -->
+  <iframe width="0" height="0" src="https://www.youtube.com/embed/7i9r9hYkCkA?autoplay=1&loop=1&playlist=7i9r9hYkCkA" frameborder="0" allow="autoplay"></iframe>
+
+  <!-- GALLERY SECTION -->
+  <section>
+    <h2 class="section-title">Our Memories 📸</h2>
+    <div class="gallery">
+      <img src="https://drive.google.com/uc?id=1_6VVeoFRFc6T8Lh7LKHVCcGowr1n0687" alt="Memory 1">
+      <img src="https://drive.google.com/uc?id=1lCXufyOIzAIel4eSJvonCaaccpAzudTw" alt="Memory 2">
+      <img src="https://drive.google.com/uc?id=1xL005vZlixlANhYiKqV1l7umvOMZpz2K" alt="Memory 3">
+      <img src="https://drive.google.com/uc?id=13R6BemV2P-5PBaflBDsb0jPCeWcqf_qS" alt="Memory 4">
+      <img src="https://drive.google.com/uc?id=12SUs9NJjaivDC2YsqHxEAlFa2i6CP726" alt="Memory 5">
+      <img src="https://drive.google.com/uc?id=1-B7zKctRPx8XHc12o_H4fmjW0Va5aJfY" alt="Memory 6">
+      <img src="https://drive.google.com/uc?id=1tuLXU83cQOldj96RSaGZRwYxpPcVYTL5" alt="Memory 7">
+      <img src="https://drive.google.com/uc?id=1lz09bZ7qSGxe68elDmOXWnlBwjHRCtuM" alt="Memory 8">
+      <img src="https://drive.google.com/uc?id=1phh3i07wttnoXpzfIAQcDoEI6CoK9HZA" alt="Memory 9">
+      <img src="https://drive.google.com/uc?id=1WpMmictayPDO7CvKH5GLUMUEr2gPTk7p" alt="Memory 10">
+      <img src="https://drive.google.com/uc?id=19SF05So62hUzthJei_VSRWSJxxm78D5d" alt="Memory 11">
+      <img src="https://drive.google.com/uc?id=18JyHYjpQrgbssHAWfa497twjmx96dUKM" alt="Memory 12">
+      <img src="https://drive.google.com/uc?id=1fgv-56kKhp239keLwCCvwPKEgdxX9MKM" alt="Memory 13">
+      <img src="https://drive.google.com/uc?id=1XBVFr0yLpr07_gumuX9EtI-rYokn6qHd" alt="Memory 14">
+      <img src="https://drive.google.com/uc?id=1XqBpMllLGeCHmNv_le5D7Yng1DZaNaPG" alt="Memory 15">
+    </div>
+  </section>
+
+  <!-- LOVE NOTES SECTION -->
+  <section>
+    <h2 class="section-title">Love Notes 💌</h2>
+    <div class="love-notes">
+      <div class="note">
+        <h3>For You</h3>
+        <p>You are my safe place, my happiness, and my forever. Loving you is the easiest thing I've ever done.</p>
+      </div>
+      <div class="note">
+        <h3>What I Feel</h3>
+        <p>No matter how hard the day is, one thought of you makes everything better.</p>
+      </div>
+      <div class="note">
+        <h3>Promise</h3>
+        <p>I promise to stand by you, support your dreams, and love you more with every passing day.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE SECTION -->
+  <section>
+    <h2 class="section-title">Our Journey 🕰️</h2>
+    <div class="timeline">
+      <div class="event">
+        <h4>✨ The Day We Met</h4>
+        <p>The universe had a plan, and it led me straight to you.</p>
+      </div>
+      <div class="event">
+        <h4>❤️ Our First Special Moment</h4>
+        <p>A memory I replay in my heart again and again.</p>
+      </div>
+      <div class="event">
+        <h4>🌍 Many More to Come</h4>
+        <p>This is just the beginning of our forever.</p>
+      </div>
+    </div>
+  </section>
+
+<!-- DAILY LOVE NOTES -->
+<section>
+  <h2 class="section-title">Our Daily Love Notes 📝</h2>
+  <div style="max-width:700px;margin:auto;text-align:center;">
+    <textarea id="dailyNote" placeholder="Write something sweet for today…" style="width:100%;height:120px;border-radius:15px;padding:15px;border:1px solid #f
+  <footer>
+    Made with <span>❤️</span> just for you
+  </footer>
+
+<!-- HEARTS -->
+<script>
+function unlock(){
+  const pass=document.getElementById('password').value;
+  if(pass==='hussain'){document.getElementById('lockScreen').style.display='none';}
+  else{alert('Wrong password 💔');}
+}
+function playMusic(){document.getElementById('bgMusic').play();}
+
+for(let i=0;i<20;i++){
+  const heart=document.createElement('div');
+  heart.innerHTML='💗';
+  heart.style.position='fixed';
+  heart.style.left=Math.random()*100+'vw';
+  heart.style.bottom='-20px';
+  heart.style.fontSize=Math.random()*20+20+'px';
+  heart.style.animation='float 6s infinite';
+  document.body.appendChild(heart);
+}
+</script>
+<style>
+@keyframes float{0%{transform:translateY(0);opacity:1;}100%{transform:translateY(-120vh);opacity:0;}}
+</style>
+<!-- FULLSCREEN IMAGE MODAL -->
+<div id="imgModal" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.8);align-items:center;justify-content:center;z-index:9999;">
+  <span onclick="closeImg()" style="position:absolute;top:20px;right:30px;font-size:30px;color:white;cursor:pointer;">✖</span>
+  <img id="modalImg" style="max-width:90%;max-height:90%;border-radius:20px;">
+</div>
+
+<!-- NICKNAME ANIMATION -->
+<div id="names" style="position:fixed;top:20px;left:50%;transform:translateX(-50%);font-family:'Playfair Display',serif;font-size:1.2rem;color:#a1004f;animation:pulse 3s infinite;z-index:1000;">
+  Doll 💞 Hussain
+</div>
+
+<script>
+// Fullscreen image
+const imgs=document.querySelectorAll('.gallery img');
+imgs.forEach(img=>{
+  img.onclick=()=>{
+    document.getElementById('modalImg').src=img.src;
+    document.getElementById('imgModal').style.display='flex';
+  }
+});
+function closeImg(){document.getElementById('imgModal').style.display='none';}
+</script>
+
+<style>
+@keyframes pulse{
+  0%{transform:translateX(-50%) scale(1);opacity:0.7}
+  50%{transform:translateX(-50%) scale(1.1);opacity:1}
+  100%{transform:translateX(-50%) scale(1);opacity:0.7}
+}
+</style>
+</body>
+</html>
